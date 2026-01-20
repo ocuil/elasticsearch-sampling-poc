@@ -106,13 +106,15 @@ Porcentaje real:        10.40%
 Edita `SAMPLING_RATE` en `.env` según tus necesidades:
 
 | Objetivo | `SAMPLING_RATE` | Resultado |
-|----------|-----------------|-----------||
+|----------|-----------------|-----------|
 | Conservar 1% | `0.01` | Descarta 99% - Ideal para alta volumetría |
 | Conservar 10% | `0.10` | Descarta 90% - **Configuración por defecto** |
 | Conservar 25% | `0.25` | Descarta 75% - Muestreo moderado |
 | Conservar 50% | `0.50` | Descarta 50% - Mitad de los datos |
 | Conservar 75% | `0.75` | Descarta 25% - Reducción ligera |
 | Sin sampling | `1.00` | Conserva 100% - Sin descarte |
+
+
 
 ### 🔍 Detalles Técnicos
 
@@ -291,6 +293,10 @@ Edit `SAMPLING_RATE` in `.env` according to your needs:
 - [Painless Scripting Language](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-scripting-painless.html)
 
 ---
+
+## 📄 License
+
+MIT License - See [LICENSE](LICENSE) file for details.
 
 ## 🤝 Contributing
 
